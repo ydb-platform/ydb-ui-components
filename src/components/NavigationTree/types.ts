@@ -1,4 +1,6 @@
-import type {DropdownMenuItemMixed} from '@gravity-ui/uikit';
+import type React from 'react';
+
+import type {DropdownMenuItemMixed} from '@gravity-ui/uikit/legacy';
 
 export type NavigationTreeNodeType =
     | 'async_replication'
@@ -83,7 +85,7 @@ export interface NavigationTreeProps<D = any, M = any> {
         path: string,
         type: NavigationTreeNodeType,
         meta: M,
-    ) => JSX.Element | undefined;
+    ) => React.ReactElement | undefined;
     activePath?: string;
     onActivePathUpdate?: (activePath: string) => void;
     cache?: boolean;

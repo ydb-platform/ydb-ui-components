@@ -1,7 +1,8 @@
 import React from 'react';
 
-import type {DropdownMenuItemMixed} from '@gravity-ui/uikit';
-import {ActionTooltip, DropdownMenu} from '@gravity-ui/uikit';
+import {ActionTooltip} from '@gravity-ui/uikit';
+import type {DropdownMenuItemMixed} from '@gravity-ui/uikit/legacy';
+import {DropdownMenu} from '@gravity-ui/uikit/legacy';
 
 import {block} from '../../utils/cn';
 
@@ -19,7 +20,7 @@ export interface TreeViewProps {
     onActionsOpenToggle?: (isOpen: boolean) => void;
     hasArrow?: boolean;
     actions?: DropdownMenuItemMixed<any>[];
-    additionalNodeElements?: JSX.Element;
+    additionalNodeElements?: React.ReactElement;
     level?: number;
     /**
      * Ref object passed to the inner item element.

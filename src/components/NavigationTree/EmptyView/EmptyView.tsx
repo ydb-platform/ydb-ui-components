@@ -11,5 +11,7 @@ interface EmptyViewProps {
 const b = block('ydb-navigation-tree-view-empty');
 
 export function EmptyView({level}: EmptyViewProps) {
-    return <TreeView name={<span className={b()}>{i18n('label_empty')}</span>} level={level} />;
+    const {t} = i18n.useTranslation();
+
+    return <TreeView name={<span className={b()}>{t('label_empty')}</span>} level={level} />;
 }

@@ -1,20 +1,16 @@
 // eslint-disable-next-line import/order
 import '@gravity-ui/uikit/styles/styles.scss';
 
-import {ThemeProvider, configure} from '@gravity-ui/uikit';
+import {Provider} from '@gravity-ui/uikit';
 import type {Decorator, Preview} from '@storybook/react';
 
-import {withLang} from './decorators/withLang';
-
-configure({lang: 'en'});
-
 const withContextProvider: Decorator = (Story, context) => {
-    const theme = context.globals.theme;
+    const {theme, lang} = context.globals;
 
     return (
-        <ThemeProvider theme={theme}>
+        <Provider theme={theme} lang={lang}>
             <Story {...context} />
-        </ThemeProvider>
+        </Provider>
     );
 };
 
@@ -29,7 +25,7 @@ const preview: Preview = {
             ],
         },
     },
-    decorators: [withLang, withContextProvider],
+    decorators: [withContextProvider],
     globalTypes: {
         theme: {
             defaultValue: 'light',

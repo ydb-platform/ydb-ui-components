@@ -11,5 +11,7 @@ interface ErrorViewProps {
 const b = block('ydb-navigation-tree-view-error');
 
 export function ErrorView({level}: ErrorViewProps) {
-    return <TreeView name={<span className={b()}>{i18n('label_error')}</span>} level={level} />;
+    const {t} = i18n.useTranslation();
+
+    return <TreeView name={<span className={b()}>{t('label_error')}</span>} level={level} />;
 }
