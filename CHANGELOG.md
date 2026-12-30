@@ -1,5 +1,16 @@
 # Changelog
 
+## [7.0.0](https://github.com/ydb-platform/ydb-ui-components/compare/v6.1.0...v7.0.0) (2026-12-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* migrate tree components to UIKit 8 ([#115](https://github.com/ydb-platform/ydb-ui-components/issues/115))
+
+### Features
+
+* migrate tree components to UIKit 8 ([#115](https://github.com/ydb-platform/ydb-ui-components/issues/115)) ([d39bc9a](https://github.com/ydb-platform/ydb-ui-components/commit/d39bc9a15d61b9bb8242d47622d55e2524f95361))
+
 ## [6.1.0](https://github.com/ydb-platform/ydb-ui-components/compare/v6.0.0...v6.1.0) (2026-07-09)
 
 
