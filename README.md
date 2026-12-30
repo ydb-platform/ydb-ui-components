@@ -4,22 +4,24 @@ A set of React components used in YDB interfaces.
 
 ## Install
 
+React 18 or 19 and Gravity UI UIKit 8 are required.
+
 ```shell
-npm install --save-dev ydb-ui-components @gravity-ui/uikit
+npm install ydb-ui-components @gravity-ui/uikit@^8
 ```
 
-## I18N
+## Theme and language
 
-Some components contain prepared text. For changing language use `configure` function.
+Import UIKit styles once and wrap the application in the UIKit provider.
+The navigation tree uses the provider's language for empty and error states.
 
-**index.js**
+```tsx
+import '@gravity-ui/uikit/styles/styles.css';
+import {Provider} from '@gravity-ui/uikit';
 
-```js
-import {configure} from 'ydb-ui-components';
-
-configure({
-  lang: 'en',
-});
+<Provider theme="light" lang="en">
+  <App />
+</Provider>;
 ```
 
 ## Development
